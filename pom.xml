@@ -76,7 +76,7 @@
         <!--suppress UnresolvedMavenProperty -->
         <logback-test-config>${maven.multiModuleProjectDirectory}/logback-test.xml</logback-test-config>
         <logback-version>1.5.12</logback-version>
-        <lombok-version>1.18.34</lombok-version>
+        <lombok-version>1.18.48</lombok-version>
 
         <project-shortname>judo-epp-common</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-epp-common</project-repositoryId>
@@ -87,7 +87,7 @@
 		<sonar.java.coveragePlugin>jacoco</sonar.java.coveragePlugin>
 		<sonar.language>java</sonar.language>
 		<sonar.java.source>${java.version}</sonar.java.source>
-		<jacoco.version>0.8.12</jacoco.version>
+		<jacoco.version>0.8.16</jacoco.version>
 
     </properties>
     <prerequisites>
