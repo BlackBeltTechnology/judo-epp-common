@@ -71,10 +71,10 @@ judo-epp-common/
 
 ### Build & Quality
 - **Maven 3.9.9** with Maven Wrapper (`./mvnw`)
-- **JaCoCo 0.8.12** — Code coverage
+- **JaCoCo 0.8.16** — Code coverage
 - **SonarQube** — Code quality analysis (sonar-maven-plugin 3.9.1.2184)
 - **Flatten Maven Plugin 1.3.0** — CI-friendly version resolution (`${revision}`)
-- **Lombok 1.18.34** — Annotation processing (available but minimally used)
+- **Lombok 1.18.48** — Annotation processing (available but minimally used)
 - **Logback 1.5.12** — Test logging
 
 ### P2 Repository Dependencies
